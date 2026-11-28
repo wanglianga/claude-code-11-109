@@ -1,0 +1,8 @@
+services:
+  imposition-workbench:
+    build: .
+    image: imposition-workbench:latest
+    container_name: imposition-workbench
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
